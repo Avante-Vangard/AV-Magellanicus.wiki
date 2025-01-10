@@ -1,24 +1,24 @@
 ## New Glyphs 
 
-Note that the gray glyphs are planned but not implemented. 
+Note that gray glyphs are planned but not implemented. 
 
 ### Quote Like Glyphs
 ![Screenshot from 2025-01-09 19-57-03](https://github.com/user-attachments/assets/2a1a88bf-21ec-4a8f-b39e-b33d2245e8e8)
 
 ### Bracketing Glyphs
-![Screenshot from 2025-01-09 20-01-30](https://github.com/user-attachments/assets/b1f205a0-69c5-4107-8e7f-0eece093e55e)
+![Screenshot from 2025-01-10 16-07-42](https://github.com/user-attachments/assets/735ad189-ace1-4cfc-846d-9ff662b8b038)
 
 ### Break Glyphs
 ![Screenshot from 2025-01-09 20-04-20](https://github.com/user-attachments/assets/44a6a589-777e-4ce7-baf8-5154c51cbd41)
 
 ### Double Struck
-![Screenshot from 2025-01-09 20-10-23](https://github.com/user-attachments/assets/a0bf4f3b-dd82-49e3-99e4-360f0f3cd706)
+![Screenshot from 2025-01-10 16-06-33](https://github.com/user-attachments/assets/10c4c082-ff76-4031-82c0-135022b67da9)
 
 ### Circled Letters
-![Screenshot from 2025-01-09 20-54-55](https://github.com/user-attachments/assets/979d2c2b-7e26-4de3-b472-eaf8fcef46fa)
+![Screenshot from 2025-01-10 17-30-59](https://github.com/user-attachments/assets/fb74e160-54f5-4bfb-ad63-25ae07d01096)
 
 ### Circled Figures
-![Screenshot from 2025-01-09 20-55-46](https://github.com/user-attachments/assets/6a0f6d49-d5d2-414f-9f6e-69df960816bc)
+![Screenshot from 2025-01-10 16-09-35](https://github.com/user-attachments/assets/d621bbac-d01f-465f-b12a-4bdcb1d2ecc8)
 
 
 
