@@ -20,5 +20,8 @@ Note that gray glyphs are planned but not implemented.
 ### Circled Figures
 ![Screenshot from 2025-01-10 16-09-35](https://github.com/user-attachments/assets/d621bbac-d01f-465f-b12a-4bdcb1d2ecc8)
 
+### Aegean Figures
+![Screenshot from 2025-01-10 17-46-50](https://github.com/user-attachments/assets/17594cbc-83a2-40b3-94a5-5c518bde8c75)
+
 
 
