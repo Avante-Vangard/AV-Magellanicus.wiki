@@ -3,13 +3,13 @@
 Note that gray glyphs are planned but not implemented. 
 
 ### Quote Like Glyphs
-![Screenshot from 2025-01-09 19-57-03](https://github.com/user-attachments/assets/2a1a88bf-21ec-4a8f-b39e-b33d2245e8e8)
+![Screenshot from 2025-01-17 15-56-49](https://github.com/user-attachments/assets/64d8636b-3d42-4421-aa84-4d0b58ab8ace)
 
 ### Bracketing Glyphs
-![Screenshot from 2025-01-10 16-07-42](https://github.com/user-attachments/assets/735ad189-ace1-4cfc-846d-9ff662b8b038)
+![Screenshot from 2025-01-17 15-58-09](https://github.com/user-attachments/assets/d029d797-f103-42a3-bb25-3892a0825c78)
 
 ### Break Glyphs
-![Screenshot from 2025-01-09 20-04-20](https://github.com/user-attachments/assets/44a6a589-777e-4ce7-baf8-5154c51cbd41)
+![Screenshot from 2025-01-17 15-59-13](https://github.com/user-attachments/assets/4c97adf7-0857-48f7-8733-a254267bfc8e)
 
 ### Double Struck
 ![Screenshot from 2025-01-10 16-06-33](https://github.com/user-attachments/assets/10c4c082-ff76-4031-82c0-135022b67da9)
